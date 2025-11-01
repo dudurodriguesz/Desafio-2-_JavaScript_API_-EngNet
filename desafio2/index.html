@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Localidades</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css">
+    
+    <style>
+       .list-columns-2 {
+            /* A mágica acontece aqui: */
+            column-count: 2;
+            column-gap: 2rem; /* Define um espaço entre as colunas */
+        }
+    </style>
+</head>
+<body>
+    <h1 class="container", style="text-align: center; color: rgb(10, 6, 245); padding: 40px;">Plataforma de Visualização de Municípios</h1>
+    <select class="form-select" aria-label="Default select example" style="width: 45%; text-align: center; margin-left: auto; margin-right: auto; "  id="uf">
+        <option selected, >Selecione uma Unidade Federativa</option>
+        <option ></option>
+    </select>
+    
+    
+    <div style="margin-top: 50px;" class="container">
+        
+        <div class="card">
+            
+            <h5 class="card-header", style="text-align: center; color: rgb(5, 20, 241); padding: 12px; ">Municípios do Estado</h5>
+
+            <div class="card-body">
+                
+                <div class="row">
+                    
+                    <div class="col-12">
+                        
+                        <ul id="mun" class="list-unstyled list-columns-2">
+                            <li>Município A</li>
+                            <li>Município B</li>
+                            <li>Município C</li>
+                            <li>Município D</li>
+                        </ul>
+                    </div>
+                    
+                    
+
+                </div>
+            </div>
+        </div>
+
+    </div>
+
+    
+   
+    
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="js/script.js"></script>
+</body>
+</html>
